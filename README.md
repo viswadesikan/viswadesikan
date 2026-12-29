@@ -1,5 +1,5 @@
 <a href="https://github.com/viswadesikan">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Viswa%20Desikan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=B.Tech%20AI%20%26%20Data%20Science%20%28Honours%29%20%7C%20Immediate%20Joiner&descAlignY=62&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Viswa%20Desikan&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=B.Tech%20AI%20and%20Data%20Science%20Honours%20-%20Immediate%20Joiner&descAlignY=62&descSize=16" alt="Viswa Desikan" />
 </a>
 
 <div align="center">
@@ -175,7 +175,7 @@ print(me.motto())
 
 | Degree | Institution | Stream | Years |
 |:---|:---|:---|:---:|
-| B.Tech %28Honours%29 | Mahendra Engineering College (Autonomous) | Artificial Intelligence & Data Science | 2023 – 2026 |
+| B.Tech (Honours) | Mahendra Engineering College (Autonomous) | Artificial Intelligence & Data Science | 2023 – 2026 |
 | Diploma | Government Polytechnic College, Palacode | Civil Engineering | 2020 – 2022 |
 
 </div>
