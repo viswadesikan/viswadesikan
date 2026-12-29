@@ -23,7 +23,7 @@ class ViswaDesikan:
     def __init__(self):
         self.name        = "Viswa Desikan"
         self.location    = "Dharmapuri, Tamil Nadu, India"
-        self.degree      = "B.Tech – AI & Data Science %28Honours%29, Mahendra Engineering College (2023–2026)"
+        self.degree      = "B.Tech – AI & Data Science (Honours), Mahendra Engineering College (2023–2026)"
         self.status      = "Fresher · Immediate Joiner"
         self.open_to     = "Data Scientist / Data Analyst / AI Engineer / AI-ML Engineer — India, remote & on-site"
         self.email       = "viswadesikan@outlook.com"
