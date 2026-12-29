@@ -1,5 +1,5 @@
 <a href="https://github.com/viswadesikan">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Viswa%20Desikan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=B.Tech%20AI%20%26%20Data%20Science%20(Honours)%20%7C%20Immediate%20Joiner&descAlignY=62&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Viswa%20Desikan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=B.Tech%20AI%20%26%20Data%20Science%20%28Honours%29%20%7C%20Immediate%20Joiner&descAlignY=62&descSize=16" />
 </a>
 
 <div align="center">
@@ -23,7 +23,7 @@ class ViswaDesikan:
     def __init__(self):
         self.name        = "Viswa Desikan"
         self.location    = "Dharmapuri, Tamil Nadu, India"
-        self.degree      = "B.Tech – AI & Data Science (Honours), Mahendra Engineering College (2023–2026)"
+        self.degree      = "B.Tech – AI & Data Science %28Honours%29, Mahendra Engineering College (2023–2026)"
         self.status      = "Fresher · Immediate Joiner"
         self.open_to     = "Data Scientist / Data Analyst / AI Engineer / AI-ML Engineer — India, remote & on-site"
         self.email       = "viswadesikan@outlook.com"
@@ -175,7 +175,7 @@ print(me.motto())
 
 | Degree | Institution | Stream | Years |
 |:---|:---|:---|:---:|
-| B.Tech (Honours) | Mahendra Engineering College (Autonomous) | Artificial Intelligence & Data Science | 2023 – 2026 |
+| B.Tech %28Honours%29 | Mahendra Engineering College (Autonomous) | Artificial Intelligence & Data Science | 2023 – 2026 |
 | Diploma | Government Polytechnic College, Palacode | Civil Engineering | 2020 – 2022 |
 
 </div>
