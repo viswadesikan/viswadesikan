@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/viswadesikan/Viswa-Desikan-Portfolio/main/static/Viswa1.jpg" alt="Viswa Desikan"/>
+<img align="right" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding"/>
 
 ```python
 class ViswaDesikan:
