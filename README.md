@@ -1,9 +1,9 @@
 <a href="https://github.com/viswadesikan">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Viswa%20Desikan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Robotics%20Engineer%20%7C%20Python%20Developer%20%7C%20AI%20Enthusiast&descAlignY=62&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Viswa%20Desikan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=B.Tech%20AI%20%26%20Data%20Science%20(Honours)%20%7C%20Immediate%20Joiner&descAlignY=62&descSize=16" />
 </a>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Viswa+Desikan+%F0%9F%91%8B;AI+Developer+%7C+Python+Developer;Building+AI+that+actually+helps+people;Passionate+about+AI,+Automation+&+Software+Development+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Viswa+Desikan+%F0%9F%91%8B;Data+Scientist+%7C+Data+Analyst+%7C+AI%2FML+Engineer;Computer+Vision+with+Python+%26+PyTorch+%F0%9F%91%81%EF%B8%8F;Dashboards+with+SQL%2C+Excel+%26+Power+BI+%F0%9F%93%8A;Immediate+Joiner+%E2%80%94+India+%26+Remote+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -22,27 +22,30 @@
 class ViswaDesikan:
     def __init__(self):
         self.name        = "Viswa Desikan"
-        self.location    = "Theerthagirinagar, Palacode, Dharmapuri, IN"
-        self.degree      = "B.Tech – AI & Data Science @ Mahendra Engineering College"
+        self.location    = "Dharmapuri, Tamil Nadu, India"
+        self.degree      = "B.Tech – AI & Data Science (Honours), Mahendra Engineering College (2023–2026)"
+        self.status      = "Fresher · Immediate Joiner"
+        self.open_to     = "Data Scientist / Data Analyst / AI Engineer / AI-ML Engineer — India, remote & on-site"
         self.email       = "viswadesikan@outlook.com"
-        self.roles       = ["AI Developer", "Python Developer", "AI Enthusiast"]
+        self.roles       = ["Data Scientist", "Data Analyst", "AI Engineer", "AI/ML Engineer"]
 
         self.stack = [
-            "Python", "Java", "SQL",
-            "HTML/CSS", "JavaScript",
-            "Git", "Postman", "Blynk IoT"
+            "Python", "SQL", "Java",
+            "Pandas", "NumPy", "Power BI", "Excel",
+            "PyTorch", "Ultralytics YOLO", "NLP",
+            "Git", "GitHub", "Databricks", "Blynk IoT"
         ]
 
-        self.currently_building = [
-            "Eco Robot – remote-operated segregation robot",
-            "AI-powered mental health support tools",
-            "E-waste gamification platform (RecTrade)"
+        self.featured_projects = [
+            "AI Pothole Detector – YOLO26n real-time road-damage detection",
+            "Sample Superstore Dashboard – $2.29M revenue · 9,994 orders · 793 customers",
+            "AI Psychiatrist – NLP & sentiment-analysis mental-health support"
         ]
 
-        self.currently_learning = [
-            "Advanced NLP & Transformers",
-            "Embedded Systems & Servo Control",
-            "Cloud Deployment & MLOps"
+        self.strengths = [
+            "Computer Vision & YOLO model training/validation",
+            "EDA, data cleaning & KPI analysis",
+            "Excel / Power BI dashboards"
         ]
 
         self.fun_fact = "I built an AI Psychiatrist before I knew what therapy was 😅"
@@ -64,31 +67,30 @@ print(me.motto())
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**AI / ML & Frameworks**
+**Data & BI**
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154f3c?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
-**IoT & Robotics**
+**AI / Computer Vision / NLP**
 
-![Blynk](https://img.shields.io/badge/Blynk%20IoT-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberry-pi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=flat-square&logo=yolo&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-70a5fd?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-38bdae?style=flat-square)
+![Sentiment Analysis](https://img.shields.io/badge/Sentiment%20Analysis-bf91f3?style=flat-square)
 
-**Tools & DevOps**
+**Tools & IoT**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Blynk](https://img.shields.io/badge/Blynk%20IoT-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 ---
 
@@ -135,7 +137,7 @@ print(me.motto())
   <summary><b>🟣 Yellow Matics — Web Developer Intern &nbsp;|&nbsp; Dec 2024 – Aug 2025</b></summary>
   <br/>
 
-  > **Stack:** `HTML` `CSS` `JavaScript` `SEO` `Technical Writing` `UI Optimization`
+  > **Focus:** `Technical Writing` `Website UI Optimization` `SEO`
 
   - ✍️ Authored in-depth articles on programming languages and emerging technologies, growing platform content depth.
   - 🎨 Optimized the website's UI/UX, improving layout performance and visitor engagement.
@@ -161,9 +163,12 @@ print(me.motto())
 
 | Project | Stack | Highlights |
 |:---|:---|:---|
-| 🗑️ **[RecTrade](https://github.com/viswadesikan)** | Python · AI Chatbot · Web · SQL | E-waste pickup platform with AI chatbot, rewards system, impact tracking & eco-friendly redemptions. **Best Team Award** at 24hr Hackathon. |
-| 🧠 **[AI Psychiatrist](https://github.com/viswadesikan)** | Python · NLP · ML · Sentiment Analysis | Mental health support platform using NLP & ML. Features personalized therapy recommendations via sentiment analysis. |
-| 🤖 **[Eco Robot](https://github.com/viswadesikan)** | Python · Blynk IoT · Servo Control · Wi-Fi | Remote-operated waste segregation robot. Optimized high-current servo power distribution; low-latency Wi-Fi control via Blynk IoT. **[In Progress]** |
+| 🕳️ **[AI Pothole Detector](https://github.com/viswadesikan/AI-Pothole-Detector)** | Python · PyTorch · Ultralytics YOLO · Supervisely | Converted Supervisely annotations to YOLO labels, validated train/val/test splits, trained & analysed a **YOLO26n** baseline for real-time road-damage detection. |
+| 📊 **[Sample Superstore Dashboard](https://github.com/viswadesikan/Sample-superstore-Dashboard)** | Excel · PivotTables · KPI Cards | End-to-end dashboard analysing **$2.29M revenue · 9,994 orders · 793 customers**. |
+| 🛒 **[Zepto Sales Analysis](https://github.com/viswadesikan/Zepto-Sales-Analysis)** | Excel · Data Analysis | Sales data analysis and dashboard insights. |
+| 🧠 **[AI Psychiatrist](https://github.com/viswadesikan/AI_Psycho)** | Python · NLP · ML · Sentiment Analysis | Mental-health support platform with personalised therapy suggestions and context-aware responses. |
+| 🗑️ **[RecTrade](https://github.com/viswadesikan/RecTrade)** | Python · AI Chatbot · SQL | E-waste pickup platform with rewards & impact tracking. **Best Team Award** at 24hr Hackathon. |
+| 🤖 **Eco Robot** | Blynk IoT · Wi-Fi | Remote-operated waste-segregation robot with low-latency Wi-Fi control. |
 
 </div>
 
@@ -177,30 +182,29 @@ print(me.motto())
 |:---:|:---|:---|
 | 🥇 | **2nd Place – 16-Hour Hackathon** | Project **HerbVista** — won 2nd prize in a competitive 16-hour coding sprint |
 | 🏆 | **Best Team Award – 24-Hour Hackathon** | Project **RecTrade** — acknowledged as Best Team out of all participating teams |
+| 🎯 | **Organizer – Ainnovat-2k25 Hackathon** | Helped organise the Ainnovat-2k25 hackathon |
 
 </div>
 
 ---
 
-## 🎓 Education & Currently Learning
+## 🎓 Education
 
 <div align="center">
 
-| Degree | Institution | Stream | Status |
+| Degree | Institution | Stream | Years |
 |:---|:---|:---|:---:|
-| B.Tech | Mahendra Engineering College | Artificial Intelligence & Data Science | 🟢 Ongoing |
+| B.Tech (Honours) | Mahendra Engineering College (Autonomous) | Artificial Intelligence & Data Science | 2023 – 2026 |
+| Diploma | Government Polytechnic College, Palacode | Civil Engineering | 2020 – 2022 |
 
 </div>
 
 <br/>
 
-```
-🧠 Currently Learning
-├── 🤗 NLP & Transformers      → HuggingFace, BERT, Fine-tuning LLMs
-├── 🤖 Robotics & Embedded     → Servo dynamics, PWM control, IoT protocols
-├── ☁️  Cloud & MLOps           → Docker, CI/CD, model deployment
-└── 🔐 Backend Engineering     → REST APIs, FastAPI, database design
-```
+<div align="center">
+  <b>🟢 Fresher · Immediate Joiner</b> — open to Data Scientist, Data Analyst, AI Engineer & AI/ML Engineer roles across India, remote & on-site.<br/>
+  Languages: English · Tamil
+</div>
 
 ---
 
@@ -209,8 +213,9 @@ print(me.motto())
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-viswadesikan@outlook.com-70a5fd?style=flat-square&logo=microsoft-outlook&logoColor=white)](mailto:viswadesikan@outlook.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-70a5fd?style=flat-square&logo=googlechrome&logoColor=white)](https://viswa-desikan-portfolio.onrender.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-viswadesikan-bf91f3?style=flat-square&logo=github&logoColor=white)](https://github.com/viswadesikan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Viswa%20Desikan-38bdae?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/viswadesikan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Viswa%20Desikan-38bdae?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viswa-desikan)
 
 </div>
 
